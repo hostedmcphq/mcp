@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.hostedmcp/directory",
+  "title": "HostedMCP Directory",
+  "description": "Search MCP servers and agent skills, read their checks, and get install config for your client.",
+  "version": "1.0.1",
+  "websiteUrl": "https://hostedmcp.org",
+  "repository": {
+    "url": "https://github.com/hostedmcphq/mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.hostedmcp.org/mcp"
+    }
+  ]
+}
